@@ -1,1 +1,3 @@
-export let a = 140
+let a = 140
+
+export default a ;
