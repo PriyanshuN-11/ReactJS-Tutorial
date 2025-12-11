@@ -1,25 +1,13 @@
 import React from 'react'
+import Card from './components/Card.jsx'
 
 const App = () => {
+  const name = "Priyanshu Negi";
   return (
     <div>
-      <div className="card">
-        <h1>Priyanshu Negi</h1>
-        <p>Front-End Developer</p>
-        <p>lorem ipsum dolor sit amet consectetur adipiscing elit</p>
-      </div>
-
-      <div className="card">
-        <h1>Priyanshu Negi</h1>
-        <p>Front-End Developer</p>
-        <p>lorem ipsum dolor sit amet consectetur adipiscing elit</p>
-      </div>
-
-      <div className="card">
-        <h1>Priyanshu Negi</h1>
-        <p>Front-End Developer</p>
-        <p>lorem ipsum dolor sit amet consectetur adipiscing elit</p>
-      </div>
+      <Card />
+      {Card()}
+      {name}
     </div>
   )
 }
